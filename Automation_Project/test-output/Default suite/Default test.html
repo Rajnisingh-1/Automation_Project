@@ -1,0 +1,184 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Aug 26 13:11:00 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>98 seconds (98341 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='edureka.tests.LoginTest.testLogin()'><b>testLogin</b><br>Test class: edureka.tests.LoginTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button type=&quot;submit&quot; class=&quot;europetnc_submit__37Mia   btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (720, 456). Other element would receive the click: &lt;iframe scrolling=&quot;no&quot; id=&quot;wiz-iframe-intent&quot; style=&quot;color-scheme: none; z-index: 2147483647; display:block; height: 100% !important; width: 100% !important;min-height:80px !important;border:0px !important; border-color:none !important;&quot; srcdoc=&quot;&amp;lt;style type=&amp;quot;text/css&amp;quot;&amp;gt;body{font-family: -apple-system,BlinkMacSystemFont,&amp;quot;Segoe UI&amp;quot;,Roboto,Oxygen,Ubuntu,Cantarell,&amp;quot;Open Sans&amp;quot;,&amp;quot;Helvetica Neue&amp;quot;,sans-serif;}.CT_InterstitialOuter{display: table;position: fixed;top: 0;left: 0;height: 100%;width: 100%;transform: translateZ(0);}.CT_InterstitialWrapper{display:table-cell;vertical-align:middle}.CT_Interstitial{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;ms-flex-pack:center;justify-content:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;width:100%;max-width:600px;margin-left:auto;margin-right:auto;padding:20px;background-color:#FFFFFF;color:#474747;text-align:center;box-sizing:border-box;position:relative;border-radius:8px}.CT_InterstitialTitle{font-size:20px}.CT_InterstitialDesc{margin-top:10px;padding:0 10%;white-space: pre-wrap;}.CT_InterstitialImage{display:block;margin:0 auto 20px;max-width:80%;max-height: 400px;}.CT_InterstitialCTA{display:inline-block;margin-top:20px;background-color:#f28046;color:#ffffff;line-height:1.1;padding:10px 20px;border-radius:4px;text-decoration:none;cursor:pointer;}.CT_InterstitialClose{cursor:pointer;position:absolute;top:-10px;right:-10px;z-index:2147483647;font-size:18px;font-weight:700;text-decoration:none;width:25px;height:25px;text-align:center;-webkit-appearance:none;line-height:22px;background:#353535;border:2px solid #fff;border-radius:100%;color:#fff}@media only screen and (max-width:768px){.CT_Interstitial{width:85%}}@media only screen and (max-width:480px){.CT_Interstitial{width:80%}.CT_InterstitialTitle{font-size:16px}.CT_InterstitialDesc{font-size:14px}.CT_InterstitialCTA{padding:12px}}&amp;lt;/style&amp;gt;&amp;lt;div id=&amp;quot;contentDiv&amp;quot; class=&amp;quot;CT_InterstitialOuter&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialWrapper&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_Interstitial&amp;quot;&amp;gt;&amp;lt;img class=&apos;CT_InterstitialImage&apos; src=&apos;https://db7hsdc8829us.cloudfront.net/dist/1658131456/i/c65491f263d84eb7a72a4b212e1c709d.jpeg?v=1687254908&apos;  alt=&apos;Upskill Now For A Better Career&apos; /&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialContents&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialTitle&amp;quot;&amp;gt;Upskill Now For A Better Career&amp;lt;/div&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialDesc&amp;quot;&amp;gt;Unleash your true potential by upskilling in the in-demand technologies of the digital era.  Check out the upcoming batches and offers.&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;a class=&apos;jsCT_CTA CT_InterstitialCTA&apos;&amp;gt;EXPLORE COURSES&amp;lt;/a&amp;gt;&amp;lt;span onclick=parent.$WZRK_WR.closeIframe(&apos;1687249696&apos;,&apos;intentPreview&apos;); class=&apos;CT_InterstitialClose&apos;&amp;gt;&amp;amp;times;&amp;lt;/span&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;14.1.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a57c94949fabacce32e0002fccb09b1, clickElement {id=f.69D6D3BEA20D543B1E40126B0FDC2191.d.F28D5BF9A8A3DD7EB2DB257894606408.e.66}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/yr/n4px0sc92yv...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59173}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:59173/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (7a57c94949fabacce32e0002fccb09b1)] -&gt; xpath: //button[text()=&apos;LOG IN&apos;]]
+Session ID: 7a57c94949fabacce32e0002fccb09b1
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at edureka.Page.LoginPage.clickLoginButton(LoginPage.java:40)
+	at edureka.tests.LoginTest.testLogin(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1244880808", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1244880808'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button type=&quot;submit&quot; class=&quot;europetnc_submit__37Mia   btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (720, 456). Other element would receive the click: &lt;iframe scrolling=&quot;no&quot; id=&quot;wiz-iframe-intent&quot; style=&quot;color-scheme: none; z-index: 2147483647; display:block; height: 100% !important; width: 100% !important;min-height:80px !important;border:0px !important; border-color:none !important;&quot; srcdoc=&quot;&amp;lt;style type=&amp;quot;text/css&amp;quot;&amp;gt;body{font-family: -apple-system,BlinkMacSystemFont,&amp;quot;Segoe UI&amp;quot;,Roboto,Oxygen,Ubuntu,Cantarell,&amp;quot;Open Sans&amp;quot;,&amp;quot;Helvetica Neue&amp;quot;,sans-serif;}.CT_InterstitialOuter{display: table;position: fixed;top: 0;left: 0;height: 100%;width: 100%;transform: translateZ(0);}.CT_InterstitialWrapper{display:table-cell;vertical-align:middle}.CT_Interstitial{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;ms-flex-pack:center;justify-content:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;width:100%;max-width:600px;margin-left:auto;margin-right:auto;padding:20px;background-color:#FFFFFF;color:#474747;text-align:center;box-sizing:border-box;position:relative;border-radius:8px}.CT_InterstitialTitle{font-size:20px}.CT_InterstitialDesc{margin-top:10px;padding:0 10%;white-space: pre-wrap;}.CT_InterstitialImage{display:block;margin:0 auto 20px;max-width:80%;max-height: 400px;}.CT_InterstitialCTA{display:inline-block;margin-top:20px;background-color:#f28046;color:#ffffff;line-height:1.1;padding:10px 20px;border-radius:4px;text-decoration:none;cursor:pointer;}.CT_InterstitialClose{cursor:pointer;position:absolute;top:-10px;right:-10px;z-index:2147483647;font-size:18px;font-weight:700;text-decoration:none;width:25px;height:25px;text-align:center;-webkit-appearance:none;line-height:22px;background:#353535;border:2px solid #fff;border-radius:100%;color:#fff}@media only screen and (max-width:768px){.CT_Interstitial{width:85%}}@media only screen and (max-width:480px){.CT_Interstitial{width:80%}.CT_InterstitialTitle{font-size:16px}.CT_InterstitialDesc{font-size:14px}.CT_InterstitialCTA{padding:12px}}&amp;lt;/style&amp;gt;&amp;lt;div id=&amp;quot;contentDiv&amp;quot; class=&amp;quot;CT_InterstitialOuter&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialWrapper&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_Interstitial&amp;quot;&amp;gt;&amp;lt;img class=&apos;CT_InterstitialImage&apos; src=&apos;https://db7hsdc8829us.cloudfront.net/dist/1658131456/i/c65491f263d84eb7a72a4b212e1c709d.jpeg?v=1687254908&apos;  alt=&apos;Upskill Now For A Better Career&apos; /&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialContents&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialTitle&amp;quot;&amp;gt;Upskill Now For A Better Career&amp;lt;/div&amp;gt;&amp;lt;div class=&amp;quot;CT_InterstitialDesc&amp;quot;&amp;gt;Unleash your true potential by upskilling in the in-demand technologies of the digital era.  Check out the upcoming batches and offers.&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;a class=&apos;jsCT_CTA CT_InterstitialCTA&apos;&amp;gt;EXPLORE COURSES&amp;lt;/a&amp;gt;&amp;lt;span onclick=parent.$WZRK_WR.closeIframe(&apos;1687249696&apos;,&apos;intentPreview&apos;); class=&apos;CT_InterstitialClose&apos;&amp;gt;&amp;amp;times;&amp;lt;/span&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;14.1.2&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a57c94949fabacce32e0002fccb09b1, clickElement {id=f.69D6D3BEA20D543B1E40126B0FDC2191.d.F28D5BF9A8A3DD7EB2DB257894606408.e.66}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/yr/n4px0sc92yv...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59173}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:59173/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (7a57c94949fabacce32e0002fccb09b1)] -&gt; xpath: //button[text()=&apos;LOG IN&apos;]]
+Session ID: 7a57c94949fabacce32e0002fccb09b1
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at edureka.Page.LoginPage.clickLoginButton(LoginPage.java:40)
+	at edureka.tests.LoginTest.testLogin(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>91</td>
+<td>edureka.tests.LoginTest@65fb9ffc</td></tr>
+</table><p>
+</body>
+</html>

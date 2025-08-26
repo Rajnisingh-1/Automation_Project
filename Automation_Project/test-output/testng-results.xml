@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-26T13:11:00 IST" name="Default suite" finished-at="2025-08-26T13:12:39 IST" duration-ms="98341">
+    <groups>
+    </groups>
+    <test started-at="2025-08-26T13:11:00 IST" name="Default test" finished-at="2025-08-26T13:12:39 IST" duration-ms="98341">
+      <class name="edureka.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:edureka.tests.LoginTest@65fb9ffc]" started-at="2025-08-26T13:11:00 IST" name="setUp" finished-at="2025-08-26T13:11:07 IST" duration-ms="6994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogin()[pri:0, instance:edureka.tests.LoginTest@65fb9ffc]" started-at="2025-08-26T13:11:07 IST" name="testLogin" finished-at="2025-08-26T13:12:38 IST" duration-ms="91092" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <button type="submit" class="europetnc_submit__37Mia   btn btn-primary">...</button> is not clickable at point (720, 456). Other element would receive the click: <iframe scrolling="no" id="wiz-iframe-intent" style="color-scheme: none; z-index: 2147483647; display:block; height: 100% !important; width: 100% !important;min-height:80px !important;border:0px !important; border-color:none !important;" srcdoc="&lt;style type=&quot;text/css&quot;&gt;body{font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Oxygen,Ubuntu,Cantarell,&quot;Open Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif;}.CT_InterstitialOuter{display: table;position: fixed;top: 0;left: 0;height: 100%;width: 100%;transform: translateZ(0);}.CT_InterstitialWrapper{display:table-cell;vertical-align:middle}.CT_Interstitial{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;ms-flex-pack:center;justify-content:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;width:100%;max-width:600px;margin-left:auto;margin-right:auto;padding:20px;background-color:#FFFFFF;color:#474747;text-align:center;box-sizing:border-box;position:relative;border-radius:8px}.CT_InterstitialTitle{font-size:20px}.CT_InterstitialDesc{margin-top:10px;padding:0 10%;white-space: pre-wrap;}.CT_InterstitialImage{display:block;margin:0 auto 20px;max-width:80%;max-height: 400px;}.CT_InterstitialCTA{display:inline-block;margin-top:20px;background-color:#f28046;color:#ffffff;line-height:1.1;padding:10px 20px;border-radius:4px;text-decoration:none;cursor:pointer;}.CT_InterstitialClose{cursor:pointer;position:absolute;top:-10px;right:-10px;z-index:2147483647;font-size:18px;font-weight:700;text-decoration:none;width:25px;height:25px;text-align:center;-webkit-appearance:none;line-height:22px;background:#353535;border:2px solid #fff;border-radius:100%;color:#fff}@media only screen and (max-width:768px){.CT_Interstitial{width:85%}}@media only screen and (max-width:480px){.CT_Interstitial{width:80%}.CT_InterstitialTitle{font-size:16px}.CT_InterstitialDesc{font-size:14px}.CT_InterstitialCTA{padding:12px}}&lt;/style&gt;&lt;div id=&quot;contentDiv&quot; class=&quot;CT_InterstitialOuter&quot;&gt;&lt;div class=&quot;CT_InterstitialWrapper&quot;&gt;&lt;div class=&quot;CT_Interstitial&quot;&gt;&lt;img class='CT_InterstitialImage' src='https://db7hsdc8829us.cloudfront.net/dist/1658131456/i/c65491f263d84eb7a72a4b212e1c709d.jpeg?v=1687254908'  alt='Upskill Now For A Better Career' /&gt;&lt;div class=&quot;CT_InterstitialContents&quot;&gt;&lt;div class=&quot;CT_InterstitialTitle&quot;&gt;Upskill Now For A Better Career&lt;/div&gt;&lt;div class=&quot;CT_InterstitialDesc&quot;&gt;Unleash your true potential by upskilling in the in-demand technologies of the digital era.  Check out the upcoming batches and offers.&lt;/div&gt;&lt;/div&gt;&lt;a class='jsCT_CTA CT_InterstitialCTA'&gt;EXPLORE COURSES&lt;/a&gt;&lt;span onclick=parent.$WZRK_WR.closeIframe('1687249696','intentPreview'); class='CT_InterstitialClose'&gt;&amp;times;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;"></iframe>
+  (Session info: chrome=139.0.7258.139)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '14.1.2', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a57c94949fabacce32e0002fccb09b1, clickElement {id=f.69D6D3BEA20D543B1E40126B0FDC2191.d.F28D5BF9A8A3DD7EB2DB257894606408.e.66}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/yr/n4px0sc92yv...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59173}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:59173/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (7a57c94949fabacce32e0002fccb09b1)] -> xpath: //button[text()='LOG IN']]
+Session ID: 7a57c94949fabacce32e0002fccb09b1]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="europetnc_submit__37Mia   btn btn-primary">...</button> is not clickable at point (720, 456). Other element would receive the click: <iframe scrolling="no" id="wiz-iframe-intent" style="color-scheme: none; z-index: 2147483647; display:block; height: 100% !important; width: 100% !important;min-height:80px !important;border:0px !important; border-color:none !important;" srcdoc="&lt;style type=&quot;text/css&quot;&gt;body{font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Oxygen,Ubuntu,Cantarell,&quot;Open Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif;}.CT_InterstitialOuter{display: table;position: fixed;top: 0;left: 0;height: 100%;width: 100%;transform: translateZ(0);}.CT_InterstitialWrapper{display:table-cell;vertical-align:middle}.CT_Interstitial{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;ms-flex-pack:center;justify-content:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;width:100%;max-width:600px;margin-left:auto;margin-right:auto;padding:20px;background-color:#FFFFFF;color:#474747;text-align:center;box-sizing:border-box;position:relative;border-radius:8px}.CT_InterstitialTitle{font-size:20px}.CT_InterstitialDesc{margin-top:10px;padding:0 10%;white-space: pre-wrap;}.CT_InterstitialImage{display:block;margin:0 auto 20px;max-width:80%;max-height: 400px;}.CT_InterstitialCTA{display:inline-block;margin-top:20px;background-color:#f28046;color:#ffffff;line-height:1.1;padding:10px 20px;border-radius:4px;text-decoration:none;cursor:pointer;}.CT_InterstitialClose{cursor:pointer;position:absolute;top:-10px;right:-10px;z-index:2147483647;font-size:18px;font-weight:700;text-decoration:none;width:25px;height:25px;text-align:center;-webkit-appearance:none;line-height:22px;background:#353535;border:2px solid #fff;border-radius:100%;color:#fff}@media only screen and (max-width:768px){.CT_Interstitial{width:85%}}@media only screen and (max-width:480px){.CT_Interstitial{width:80%}.CT_InterstitialTitle{font-size:16px}.CT_InterstitialDesc{font-size:14px}.CT_InterstitialCTA{padding:12px}}&lt;/style&gt;&lt;div id=&quot;contentDiv&quot; class=&quot;CT_InterstitialOuter&quot;&gt;&lt;div class=&quot;CT_InterstitialWrapper&quot;&gt;&lt;div class=&quot;CT_Interstitial&quot;&gt;&lt;img class='CT_InterstitialImage' src='https://db7hsdc8829us.cloudfront.net/dist/1658131456/i/c65491f263d84eb7a72a4b212e1c709d.jpeg?v=1687254908'  alt='Upskill Now For A Better Career' /&gt;&lt;div class=&quot;CT_InterstitialContents&quot;&gt;&lt;div class=&quot;CT_InterstitialTitle&quot;&gt;Upskill Now For A Better Career&lt;/div&gt;&lt;div class=&quot;CT_InterstitialDesc&quot;&gt;Unleash your true potential by upskilling in the in-demand technologies of the digital era.  Check out the upcoming batches and offers.&lt;/div&gt;&lt;/div&gt;&lt;a class='jsCT_CTA CT_InterstitialCTA'&gt;EXPLORE COURSES&lt;/a&gt;&lt;span onclick=parent.$WZRK_WR.closeIframe('1687249696','intentPreview'); class='CT_InterstitialClose'&gt;&amp;times;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;"></iframe>
+  (Session info: chrome=139.0.7258.139)
+Build info: version: '4.32.0', revision: 'd17c8aa950'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '14.1.2', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a57c94949fabacce32e0002fccb09b1, clickElement {id=f.69D6D3BEA20D543B1E40126B0FDC2191.d.F28D5BF9A8A3DD7EB2DB257894606408.e.66}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/yr/n4px0sc92yv...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59173}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:59173/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (7a57c94949fabacce32e0002fccb09b1)] -> xpath: //button[text()='LOG IN']]
+Session ID: 7a57c94949fabacce32e0002fccb09b1
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at edureka.Page.LoginPage.clickLoginButton(LoginPage.java:40)
+at edureka.tests.LoginTest.testLogin(LoginTest.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:edureka.tests.LoginTest@65fb9ffc]" started-at="2025-08-26T13:12:38 IST" name="tearDown" finished-at="2025-08-26T13:12:39 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- edureka.tests.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
